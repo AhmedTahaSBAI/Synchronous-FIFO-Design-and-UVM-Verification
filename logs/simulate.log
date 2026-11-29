@@ -1,0 +1,150 @@
+Time resolution is 1 ps
+UVM_INFO C:/AMDDesignTools/2025.2.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+UVM_INFO C:/AMDDesignTools/2025.2.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/AMDDesignTools/2025.2.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 19135000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(82) @ 19135000: uvm_test_top.env.coverage [COV] Covergroup : 100.0 %
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(83) @ 19135000: uvm_test_top.env.coverage [COV] ecriture au plein (V8, V12)  : 544
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(84) @ 19135000: uvm_test_top.env.coverage [COV] lecture au vide   (V9, V11)  : 501
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(85) @ 19135000: uvm_test_top.env.coverage [COV] simultane au vide     (V11)  : 107
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(86) @ 19135000: uvm_test_top.env.coverage [COV] simultane intermediaire (V10): 88
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(87) @ 19135000: uvm_test_top.env.coverage [COV] simultane au plein    (V12)  : 98
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(89) @ 19135000: uvm_test_top.env.coverage [COV] ecritures acceptees au total : 434 (tours : 54)
+UVM_INFO ../../../../../uvm_tb/fifo_scoreboard.sv(91) @ 19135000: uvm_test_top.env.scoreboard [SCB] PASS : 4258 verifications, 0 erreur
+UVM_INFO C:/AMDDesignTools/2025.2.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 19135000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   12
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     7
+[RNTST]     1
+[SCB]     1
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 19135 ns : File "C:/AMDDesignTools/2025.2.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+INFO:  (TCL) Writing Functional Coverage Database at path : cov_db\xsim.covdb\fifo_cov\xsim.covinfo
+INFO-SAVE : (TCL) Code Coverage DB saved successfully at : cov_db\xsim.codeCov\fifo_cov\xsim.CCInfo
+
+ Options Set are : 
+
+   Report Format              : html
+   Log File                   : xcrg.log
+   Functional Coverage Dir[s] : cov_db
+   Functional Coverage DB[s]  : fifo_cov
+   Code Coverage Dir[s]       : cov_db
+   Code Coverage DB[s]        : fifo_cov
+
+
+********************************************************
+                  Code Coverage Report 
+********************************************************
+
+ Restoring Code Coverage DB[s] from : 
+  1	cov_db/xsim.codeCov/fifo_cov/xsim.CCInfo
+
+ Created Coverage Report Directory     : cov_report/codeCoverageReport
+
+ Code Coverage HTML Report directory              : cov_report/codeCoverageReport
+
+ Line Coverage Score 97.8723
+ Branch Coverage Score 41.5254
+ Condition Coverage Score 73.2143
+ Toggle Coverage Score 35.6
+
+
+
+********************************************************
+                  Functional Coverage Report 
+********************************************************
+
+ Restoring Functional Coverage DB[s] from : 
+  1	cov_db/xsim.covdb/fifo_cov/xsim.covinfo
+
+ Line Coverage Score 97.8723
+ Branch Coverage Score 41.5254
+ Condition Coverage Score 73.2143
+ Toggle Coverage Score 35.6
+
+ Created Coverage Report Directory    : cov_report/functionalCoverageReport
+
+ Functional Coverage HTML Report directory        : cov_report/functionalCoverageReport
+
+ Creating dashboard.html 
+
+ Creating groups.html 
+
+ Creating grp0.html 
+
+UVM_INFO C:/AMDDesignTools/2025.2.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+UVM_INFO C:/AMDDesignTools/2025.2.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/AMDDesignTools/2025.2.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 19135000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(82) @ 19135000: uvm_test_top.env.coverage [COV] Covergroup : 100.0 %
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(83) @ 19135000: uvm_test_top.env.coverage [COV] ecriture au plein (V8, V12)  : 544
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(84) @ 19135000: uvm_test_top.env.coverage [COV] lecture au vide   (V9, V11)  : 501
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(85) @ 19135000: uvm_test_top.env.coverage [COV] simultane au vide     (V11)  : 107
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(86) @ 19135000: uvm_test_top.env.coverage [COV] simultane intermediaire (V10): 88
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(87) @ 19135000: uvm_test_top.env.coverage [COV] simultane au plein    (V12)  : 98
+UVM_INFO ../../../../../uvm_tb/fifo_coverage.sv(89) @ 19135000: uvm_test_top.env.coverage [COV] ecritures acceptees au total : 434 (tours : 54)
+UVM_INFO ../../../../../uvm_tb/fifo_scoreboard.sv(91) @ 19135000: uvm_test_top.env.scoreboard [SCB] PASS : 4258 verifications, 0 erreur
+UVM_INFO C:/AMDDesignTools/2025.2.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 19135000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   12
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     7
+[RNTST]     1
+[SCB]     1
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 19135 ns : File "C:/AMDDesignTools/2025.2.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
