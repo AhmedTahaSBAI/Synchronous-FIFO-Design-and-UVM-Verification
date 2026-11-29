@@ -268,7 +268,6 @@ UVM_FATAL :    0
 
 The full log is in [`logs/simulate.log`](logs/simulate.log).
 
-**[ADD LOG, OPTIONAL: a second block with the compile or elaboration output, or delete this line.]**
 
 ### Waveforms
 
